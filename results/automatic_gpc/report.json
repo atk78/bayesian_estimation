@@ -1,0 +1,50 @@
+{
+  "status": "indeterminate",
+  "decision": "withheld",
+  "candidates": [
+    8,
+    9,
+    7
+  ],
+  "warnings": [
+    "BIC screening can omit plausible models; BIC is not a final selection.",
+    "Time budget exceeded; incomplete results are indeterminate.",
+    "Grid and prior sensitivity experiments were not performed; final results are withheld.",
+    "Independent seeds are only a preliminary comparison; minimal diagnostics do not guarantee convergence.",
+    "TI is provisional; posterior probabilities and Bayesian area summaries are not reported."
+  ],
+  "elapsed_seconds": 45.00028289994225,
+  "budget_exceeded": true,
+  "sensitivity_experiments_performed": false,
+  "config": {
+    "max_k": 10,
+    "starts": 4,
+    "max_nfev": 350,
+    "ar_iterations": 5,
+    "rho_tolerance": 0.002,
+    "bic_delta": 10.0,
+    "width_bounds": [
+      0.06,
+      3.0
+    ],
+    "sigma_factors": [
+      0.0001,
+      0.5
+    ],
+    "rho_bounds": [
+      -0.98,
+      0.98
+    ],
+    "replicas": 12,
+    "beta_min": 1e-10,
+    "sweeps": 1000,
+    "burn": 50,
+    "thin": 5,
+    "seeds": [
+      2026,
+      2027
+    ],
+    "budget_seconds": 45.0
+  },
+  "data_path": "data\\gpc_synthetic_data.csv"
+}
